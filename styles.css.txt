@@ -1,0 +1,110 @@
+/* ========================================= */
+/* Basic Styles (apply to all pages)         */
+/* ========================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #555;
+}
+
+nav a {
+    display: block;
+    padding: 1em 1.5em;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    background-color: #777;
+}
+
+/* ========================================= */
+/* Home Page Specifics                       */
+/* ========================================= */
+
+main {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.artist-info {
+    display: flex;
+    flex-wrap: wrap; /* Allows sections to wrap on smaller screens */
+    align-items: flex-start;
+    gap: 40px; /* Space between the text and images */
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.artist-text {
+    flex: 2; /* Takes up more space than the images on larger screens */
+}
+
+.artist-text h1 {
+    color: #333;
+    border-bottom: 2px solid #555;
+    padding-bottom: 10px;
+}
+
+.artist-images {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between images */
+}
+
+.artist-images img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease; /* Adds a smooth transition for the hover effect */
+}
+
+.artist-images img:hover {
+    transform: scale(1.05); /* Slight enlargement on hover */
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* ========================================= */
+/* Responsive Design (for smaller screens)   */
+/* ========================================= */
+
+@media (max-width: 768px) {
+    .artist-info {
+        flex-direction: column; /* Stacks text and images vertically */
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+}
